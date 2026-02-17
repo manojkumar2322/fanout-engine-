@@ -1,0 +1,21 @@
+user_id,name,email,country,signup_date,plan,mrr_usd,active
+1001,Alice Johnson,alice.j@example.com,US,2023-01-15,pro,99.00,true
+1002,Bob Martinez,bob.m@example.com,MX,2023-02-20,starter,19.00,true
+1003,Carol White,carol.w@example.com,GB,2023-03-05,enterprise,499.00,true
+1004,David Kim,david.k@example.com,KR,2023-03-12,pro,99.00,false
+1005,"Smith, Jane",jane.s@example.com,CA,2023-04-01,starter,19.00,true
+1006,Erik Larsson,erik.l@example.com,SE,2023-04-18,pro,99.00,true
+1007,Fatima Al-Hassan,fatima.h@example.com,AE,2023-05-02,enterprise,499.00,true
+1008,George Brown,george.b@example.com,AU,2023-05-15,starter,19.00,false
+1009,Hiroshi Tanaka,hiroshi.t@example.com,JP,2023-06-01,pro,99.00,true
+1010,Isabella Rossi,isabella.r@example.com,IT,2023-06-20,starter,19.00,true
+1011,James O'Brien,james.ob@example.com,IE,2023-07-04,pro,99.00,true
+1012,Katerina Novak,katerina.n@example.com,CZ,2023-07-19,starter,19.00,true
+1013,Liam O'Connor,liam.oc@example.com,IE,2023-08-01,enterprise,499.00,true
+1014,Maria Silva,maria.s@example.com,BR,2023-08-15,pro,99.00,false
+1015,Niels Andersen,niels.a@example.com,DK,2023-09-01,starter,19.00,true
+1016,Olivia Chen,olivia.c@example.com,SG,2023-09-14,pro,99.00,true
+1017,Pedro Gonzalez,pedro.g@example.com,ES,2023-10-01,enterprise,499.00,true
+1018,Quinn Adams,quinn.a@example.com,US,2023-10-20,starter,19.00,true
+1019,Ravi Patel,ravi.p@example.com,IN,2023-11-05,pro,99.00,true
+1020,Sofia Johansson,sofia.j@example.com,SE,2023-11-18,starter,19.00,true

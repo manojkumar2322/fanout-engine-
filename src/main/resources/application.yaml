@@ -1,0 +1,62 @@
+fanout:
+  # Ingestion settings
+  ingestion:
+    file-path: "sample-data/records.csv"
+    file-format: "CSV"   # CSV, JSONL, FIXED_WIDTH
+    batch-size: 500
+    queue-capacity: 10000
+
+  # Observability settings
+  observability:
+    report-interval-seconds: 5
+
+  # Sink configurations
+  sinks:
+    rest-api:
+      enabled: true
+      endpoint: "http://mock-api.internal/ingest"
+      rate-limit-per-second: 50
+      timeout-ms: 5000
+      max-retries: 3
+      retry-delay-ms: 200
+      thread-pool-size: 10
+      format: "JSON"
+
+    grpc:
+      enabled: true
+      host: "mock-grpc.internal"
+      port: 9090
+      rate-limit-per-second: 200
+      timeout-ms: 3000
+      max-retries: 3
+      retry-delay-ms: 100
+      thread-pool-size: 10
+      format: "PROTOBUF"
+
+    message-queue:
+      enabled: true
+      broker: "mock-kafka.internal:9092"
+      topic: "data-fanout-topic"
+      rate-limit-per-second: 500
+      timeout-ms: 2000
+      max-retries: 3
+      retry-delay-ms: 50
+      thread-pool-size: 8
+      format: "XML"
+
+    wide-column-db:
+      enabled: true
+      contact-points: "mock-cassandra.internal:9042"
+      keyspace: "fanout_ks"
+      table: "records"
+      rate-limit-per-second: 1000
+      timeout-ms: 1000
+      max-retries: 3
+      retry-delay-ms: 50
+      thread-pool-size: 20
+      format: "AVRO"
+
+  # Dead Letter Queue settings
+  dlq:
+    enabled: true
+    output-file: "output/dlq.jsonl"

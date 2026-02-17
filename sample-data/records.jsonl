@@ -1,0 +1,5 @@
+{"user_id":"1001","name":"Alice Johnson","email":"alice.j@example.com","country":"US","signup_date":"2023-01-15","plan":"pro","mrr_usd":"99.00","active":"true"}
+{"user_id":"1002","name":"Bob Martinez","email":"bob.m@example.com","country":"MX","signup_date":"2023-02-20","plan":"starter","mrr_usd":"19.00","active":"true"}
+{"user_id":"1003","name":"Carol White","email":"carol.w@example.com","country":"GB","signup_date":"2023-03-05","plan":"enterprise","mrr_usd":"499.00","active":"true"}
+{"user_id":"1004","name":"David Kim","email":"david.k@example.com","country":"KR","signup_date":"2023-03-12","plan":"pro","mrr_usd":"99.00","active":"false"}
+{"user_id":"1005","name":"Fatima Al-Hassan","email":"fatima.h@example.com","country":"AE","signup_date":"2023-05-02","plan":"enterprise","mrr_usd":"499.00","active":"true"}
